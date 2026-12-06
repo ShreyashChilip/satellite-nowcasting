@@ -1,0 +1,27 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Satellite data, checkpoints, and generated outputs
+*.h5
+*.hdf5
+*.npy
+*.pt
+*.pth
+ckpt*.pt
+ddpm_ckpt*.pt
+outputs/
+results/
+predictions/
+prediction_*.png
+latest_*.png
+example_*.png
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
